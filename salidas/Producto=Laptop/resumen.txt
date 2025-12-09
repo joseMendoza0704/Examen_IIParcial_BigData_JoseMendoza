@@ -1,0 +1,4 @@
+Producto: Laptop
+Total de ventas del producto: 29893.03
+Cantidad de registros: 15
+Precio Unitario promedio: 815.22

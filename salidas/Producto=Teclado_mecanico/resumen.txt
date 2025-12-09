@@ -1,0 +1,4 @@
+Producto: Teclado mecánico
+Total de ventas del producto: 28808.66
+Cantidad de registros: 14
+Precio Unitario promedio: 633.10

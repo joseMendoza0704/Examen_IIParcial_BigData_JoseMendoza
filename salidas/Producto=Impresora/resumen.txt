@@ -1,0 +1,4 @@
+Producto: Impresora
+Total de ventas del producto: 15999.81
+Cantidad de registros: 11
+Precio Unitario promedio: 727.94

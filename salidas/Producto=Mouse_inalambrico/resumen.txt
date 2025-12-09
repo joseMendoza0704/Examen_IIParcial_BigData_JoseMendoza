@@ -1,0 +1,4 @@
+Producto: Mouse inalámbrico
+Total de ventas del producto: 21395.56
+Cantidad de registros: 15
+Precio Unitario promedio: 663.05
